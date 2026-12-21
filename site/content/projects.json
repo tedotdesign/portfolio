@@ -1,165 +1,288 @@
 {
   "lenses": [
-    { "id": "architecture", "label": "Architecture" },
-    { "id": "web-growth", "label": "Web & growth" },
-    { "id": "evaluation", "label": "Evaluation" },
-    { "id": "analytics", "label": "Analytics" }
+    {
+      "id": "architecture",
+      "label": "Architecture"
+    },
+    {
+      "id": "web-growth",
+      "label": "Web & growth"
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation"
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics"
+    }
   ],
   "projects": [
     {
-      "slug": "project-01",
-      "placeholder": true,
-      "title": "Project one title",
-      "oneLiner": "One sentence: the system you built and the decision it made possible.",
-      "lenses": ["architecture", "analytics"],
-      "role": "Your role",
-      "timeline": "Year · duration",
-      "stack": ["Tool", "Tool", "Tool"],
-      "map": { "x": 18, "y": 30 },
-      "metrics": [
-        { "label": "Outcome metric", "value": "00%", "note": "What changed, measured how" },
-        { "label": "Second metric", "value": "0.0×", "note": "Baseline → result" },
-        { "label": "Scale", "value": "000k", "note": "Rows, users, events…" }
+      "slug": "one-source-of-truth",
+      "placeholder": false,
+      "title": "One source of truth for a DTC brand",
+      "oneLiner": "Turned spreadsheets and tools that didn't share data into one governed customer record.",
+      "lenses": [
+        "architecture",
+        "analytics"
       ],
-      "problem": "Who had the problem, what it was costing them, and why it was hard. Two or three sentences.",
-      "approach": "What you did first, what you tried, and the key choice you made (and why). Name the trade-off.",
+      "role": "Sole technical owner · ONYX Motors",
+      "timeline": "2025–2026 · 1 yr 8 mos",
+      "stack": [
+        "Shopify Plus",
+        "Zoho CRM",
+        "Admin API",
+        "Webhooks",
+        "Klaviyo"
+      ],
+      "map": {
+        "x": 18,
+        "y": 30
+      },
+      "metrics": [
+        {
+          "label": "Duplicates resolved",
+          "value": "~20,000",
+          "note": "Customer records, in production"
+        },
+        {
+          "label": "Platforms owned",
+          "value": "~10",
+          "note": "Sole technical owner"
+        },
+        {
+          "label": "SOPs and docs",
+          "value": "20+",
+          "note": "Onboarding and operations"
+        }
+      ],
+      "problem": "Customer data sat in spreadsheets and in tools that didn't share it. Every system kept its own copy of the customer, and duplicate records piled up.",
+      "approach": "I built the CRM from the ground up as the customer data platform, with custom modules for every touchpoint. Then I architected the Shopify Plus – CRM integration: native connectors plus Admin API middleware that sanitizes each record on the way in.",
       "system": {
-        "caption": "How data moves from where it starts to the decision it informs.",
+        "caption": "How a customer record moves from the store to every tool that uses it.",
         "nodes": [
-          { "label": "Sources", "detail": "Where the data starts" },
-          { "label": "Ingest", "detail": "How it is collected and cleaned" },
-          { "label": "Model", "detail": "Warehouse, tables, logic" },
-          { "label": "Activate", "detail": "Dashboard, message, report" },
-          { "label": "Decision", "detail": "What someone did differently" }
+          {
+            "label": "Shopify Plus",
+            "detail": "Orders and customers"
+          },
+          {
+            "label": "Middleware",
+            "detail": "Sanitizes each record"
+          },
+          {
+            "label": "CRM",
+            "detail": "One intent-based customer profile"
+          },
+          {
+            "label": "Klaviyo and ads",
+            "detail": "Clean audiences to Meta and Google"
+          },
+          {
+            "label": "Team",
+            "detail": "One set of records to work from"
+          }
         ]
       },
-      "outcome": "The result in plain language, with the number. Compare against a baseline.",
-      "decision": "The specific decision or change that happened because of this work.",
-      "ethics": "Consent, privacy, access, evals or guardrails you put in place. Delete this section if it does not apply.",
-      "links": [{ "label": "Live demo", "href": "#" }, { "label": "Code", "href": "#" }]
-    },
-    {
-      "slug": "project-02",
-      "placeholder": true,
-      "title": "Project two title",
-      "oneLiner": "One sentence: the system you built and the decision it made possible.",
-      "lenses": ["web-growth"],
-      "role": "Your role",
-      "timeline": "Year · duration",
-      "stack": ["Tool", "Tool"],
-      "map": { "x": 46, "y": 18 },
-      "metrics": [
-        { "label": "Conversion", "value": "+0.0pt", "note": "Experiment result" },
-        { "label": "Cycle time", "value": "−00%", "note": "Before → after" }
-      ],
-      "problem": "Who had the problem, what it was costing them, and why it was hard.",
-      "approach": "What you did first, what you tried, and the key choice you made.",
-      "system": {
-        "caption": "From visit to pipeline: where the experience sits and what it measures.",
-        "nodes": [
-          { "label": "Visit", "detail": "Traffic source" },
-          { "label": "Experience", "detail": "Page, chat, personalization" },
-          { "label": "Measure", "detail": "Events and experiment" },
-          { "label": "CRM", "detail": "Lead routing" },
-          { "label": "Pipeline", "detail": "Opportunity created" }
-        ]
-      },
-      "outcome": "The result in plain language, with the number.",
-      "decision": "What the team kept, changed or rolled out because of it.",
-      "ethics": "AI guardrails, evals, consent or accessibility choices.",
-      "links": [{ "label": "Live demo", "href": "#" }]
-    },
-    {
-      "slug": "project-03",
-      "placeholder": true,
-      "title": "Project three title",
-      "oneLiner": "One sentence: the system you built and the decision it made possible.",
-      "lenses": ["evaluation", "analytics"],
-      "role": "Your role",
-      "timeline": "Year · duration",
-      "stack": ["Tool", "Tool", "Tool"],
-      "map": { "x": 72, "y": 42 },
-      "metrics": [
-        { "label": "Data quality", "value": "00%", "note": "Records passing checks" },
-        { "label": "Reporting time", "value": "−00h", "note": "Per month" }
-      ],
-      "problem": "Who had the problem, what it was costing them, and why it was hard.",
-      "approach": "What you did first, what you tried, and the key choice you made.",
-      "system": {
-        "caption": "From survey or program record to the change a team made.",
-        "nodes": [
-          { "label": "Collect", "detail": "Surveys, intake, case records" },
-          { "label": "Check", "detail": "Quality rules" },
-          { "label": "Analyze", "detail": "Quantitative and qualitative" },
-          { "label": "Report", "detail": "Report card, funder report" },
-          { "label": "Improve", "detail": "Program change (CQI)" }
-        ]
-      },
-      "outcome": "The result in plain language, with the number.",
-      "decision": "The program or process change that followed.",
-      "ethics": "Consent, minors' data, language access (EN/ES), AI use limits.",
+      "outcome": "About 20,000 duplicate customer records resolved in production, with records tied to intent-based customer profiles.",
+      "decision": "Customer records moved off spreadsheets, and the CRM became the record the other tools sync from.",
+      "ethics": "Role-based access redesigned twice in one year, with quarterly access reviews across the stack.",
       "links": []
     },
     {
-      "slug": "project-04",
-      "placeholder": true,
-      "title": "Project four title",
-      "oneLiner": "One sentence: the system you built and the decision it made possible.",
-      "lenses": ["architecture", "web-growth"],
-      "role": "Your role",
-      "timeline": "Year · duration",
-      "stack": ["Tool", "Tool"],
-      "map": { "x": 30, "y": 70 },
-      "metrics": [
-        { "label": "Time to value", "value": "00d", "note": "Kickoff → live" },
-        { "label": "Integrations", "value": "0", "note": "Systems connected" }
+      "slug": "paid-media-in-house",
+      "placeholder": false,
+      "title": "Paid media, taken in-house",
+      "oneLiner": "Connected tracking and clean audiences, then ran Google and Meta advertising in-house.",
+      "lenses": [
+        "web-growth",
+        "analytics"
       ],
-      "problem": "Who had the problem, what it was costing them, and why it was hard.",
-      "approach": "What you did first, what you tried, and the key choice you made.",
+      "role": "Sole technical owner · ONYX Motors",
+      "timeline": "2025–2026",
+      "stack": [
+        "GA4",
+        "Google Tag Manager",
+        "Meta Conversions API",
+        "Merchant Center",
+        "Klaviyo"
+      ],
+      "map": {
+        "x": 46,
+        "y": 18
+      },
+      "metrics": [
+        {
+          "label": "Return on ad spend",
+          "value": "~8x",
+          "note": "Google and Meta, in-house"
+        },
+        {
+          "label": "Agencies managed",
+          "value": "3",
+          "note": "Held to targets; one replaced"
+        }
+      ],
+      "problem": "Paid media ran through outside agencies, and the tools that measured it didn't share clean customer data.",
+      "approach": "I set up GA4, Google Tag Manager, Meta Conversions API and Merchant Center, synced clean audiences from the CRM to Meta and Google, and ran Klaviyo flows (abandoned cart, test-ride follow-up, location segments), popups and SMS.",
       "system": {
-        "caption": "How the platforms connect and where each event goes.",
+        "caption": "From a store visit to the audience and the ad it informs.",
         "nodes": [
-          { "label": "App / SDK", "detail": "Events captured" },
-          { "label": "API", "detail": "Server-side sync" },
-          { "label": "Platform", "detail": "Segments, journeys" },
-          { "label": "Channels", "detail": "Email, push, in-app" },
-          { "label": "KPI", "detail": "Retention, revenue" }
+          {
+            "label": "Store",
+            "detail": "Site interactions"
+          },
+          {
+            "label": "Tracking",
+            "detail": "GA4, Tag Manager, Conversions API"
+          },
+          {
+            "label": "CRM",
+            "detail": "Clean audiences"
+          },
+          {
+            "label": "Meta and Google",
+            "detail": "Campaigns, run in-house"
+          },
+          {
+            "label": "Lifecycle",
+            "detail": "Klaviyo flows and SMS"
+          }
         ]
       },
-      "outcome": "The result in plain language, with the number.",
-      "decision": "What the client or team did next.",
-      "ethics": "Security, compliance and data-minimization choices.",
+      "outcome": "Paid media reached about 8x return on ad spend.",
+      "decision": "Three agencies were held to performance targets, and one was replaced.",
+      "ethics": "",
       "links": []
     },
     {
-      "slug": "project-05",
-      "placeholder": true,
-      "title": "Project five title",
-      "oneLiner": "One sentence: the system you built and the decision it made possible.",
-      "lenses": ["analytics", "evaluation"],
-      "role": "Your role",
-      "timeline": "Year · duration",
-      "stack": ["Tool", "Tool"],
-      "map": { "x": 82, "y": 76 },
-      "metrics": [
-        { "label": "Outcome metric", "value": "00%", "note": "What changed" },
-        { "label": "Queries / models", "value": "00", "note": "Built and documented" }
+      "slug": "momsherbs-agents",
+      "placeholder": false,
+      "title": "MomsHerbs: governed data and AI agents",
+      "oneLiner": "A marketing data stack for an invented brand, with three AI agents that work only from governed metrics.",
+      "lenses": [
+        "evaluation",
+        "analytics",
+        "architecture"
       ],
-      "problem": "Who had the problem, what it was costing them, and why it was hard.",
-      "approach": "What you did first, what you tried, and the key choice you made.",
+      "role": "Designer and builder · personal project",
+      "timeline": "2026",
+      "stack": [
+        "dbt",
+        "MetricFlow",
+        "Cloudflare Workers",
+        "D1",
+        "Workers AI"
+      ],
+      "map": {
+        "x": 72,
+        "y": 42
+      },
+      "metrics": [
+        {
+          "label": "Governed metrics",
+          "value": "8",
+          "note": "Defined once, in the data model"
+        },
+        {
+          "label": "AI agents",
+          "value": "3",
+          "note": "Watcher, analyst, operator"
+        },
+        {
+          "label": "Eval questions",
+          "value": "20",
+          "note": "Answerable and out of scope"
+        }
+      ],
+      "problem": "Marketing questions need answers from checked data, and AI tools need clear rules for what they may do alone.",
+      "approach": "I modelled one year of data with dbt and MetricFlow, then put three agents on top: a watcher that flags channels where return on ad spend falls or acquisition cost rises, an analyst that answers only from the governed metrics, and an operator that turns findings into proposed actions.",
       "system": {
-        "caption": "From raw events to the metric leadership watches.",
+        "caption": "From raw records to an action a person approves.",
         "nodes": [
-          { "label": "Events", "detail": "Raw tables" },
-          { "label": "Transform", "detail": "SQL models" },
-          { "label": "Metrics", "detail": "Definitions" },
-          { "label": "Dashboard", "detail": "Who looks, how often" },
-          { "label": "Decision", "detail": "What changed" }
+          {
+            "label": "Raw data",
+            "detail": "Orders, ads, customers"
+          },
+          {
+            "label": "Data model",
+            "detail": "Tested dbt models"
+          },
+          {
+            "label": "Metrics",
+            "detail": "Eight governed definitions"
+          },
+          {
+            "label": "Agents",
+            "detail": "Watch, answer, propose"
+          },
+          {
+            "label": "Approval",
+            "detail": "A person decides; every step logged"
+          }
         ]
       },
-      "outcome": "The result in plain language, with the number.",
-      "decision": "The decision it informed.",
-      "ethics": "Privacy and access choices.",
+      "outcome": "The watcher runs daily, the analyst declines anything outside the governed metrics, and exports and budget moves wait for a person's approval.",
+      "decision": "Every action an agent proposes is checked on the server against one rule list.",
+      "ethics": "Customer-level exports include only consented customers, with emails masked. Sending email or SMS is never allowed, and every step goes to an audit log.",
+      "links": [
+        {
+          "label": "Live data site",
+          "href": "https://momsherbs.tnt-dev-env.workers.dev/demo/"
+        },
+        {
+          "label": "Agents console",
+          "href": "https://momsherbs-agents.tnt-dev-env.workers.dev/console/"
+        }
+      ]
+    },
+    {
+      "slug": "wildfire-relief-site",
+      "placeholder": false,
+      "title": "Wildfire relief information site",
+      "oneLiner": "Built and maintained features for a public site serving people affected by the January 2025 Los Angeles fires.",
+      "lenses": [
+        "web-growth"
+      ],
+      "role": "Volunteer developer",
+      "timeline": "2025 · 2 mos",
+      "stack": [
+        "Git",
+        "Webhooks"
+      ],
+      "map": {
+        "x": 30,
+        "y": 70
+      },
+      "metrics": [
+        {
+          "label": "Views",
+          "value": "280,000+",
+          "note": "Public information site"
+        }
+      ],
+      "problem": "People affected by the January 2025 Los Angeles fires needed one place for public information.",
+      "approach": "I built and maintained features for the site as a volunteer developer.",
+      "system": {
+        "caption": "From public information to the people who needed it.",
+        "nodes": [
+          {
+            "label": "Public information",
+            "detail": "Relief resources"
+          },
+          {
+            "label": "Website",
+            "detail": "Features built and maintained"
+          },
+          {
+            "label": "Readers",
+            "detail": "People affected by the fires"
+          }
+        ]
+      },
+      "outcome": "The site reached 280,000+ views.",
+      "decision": "",
+      "ethics": "",
       "links": []
     }
   ]

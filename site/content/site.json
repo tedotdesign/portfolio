@@ -1,32 +1,33 @@
 {
   "page": {
-    "title": "te.design"
+    "title": "te.design - Ten Dao, Software Engineer & Solutions Architect",
+    "description": "Software engineer and solutions architect owning and scaling marketing technology on clean, connected customer data."
   },
   "brand": {
     "first": "te",
     "second": "design"
   },
   "opening": {
-    "headline": "Digital Marketing | Technologist",
-    "intro": "Expanding your value across the web.",
-    "secondLine": "Scroll to learn more.."
+    "headline": "Software Engineer & | Solutions Architect",
+    "intro": "Owning and scaling marketing technology on clean, connected customer data.",
+    "secondLine": "Scroll to learn more."
   },
   "firstSteps": {
-    "words": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+    "words": "I bring an engineering background in ETL, API integrations, CRM, email and SMS to disjointed setups: spreadsheets, duplicate customer records and tools that don't share data. Then I turn them into one governed system a team can trust."
   },
   "habit": {
-    "heading": "Consectetur.",
-    "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore."
+    "heading": "One source of truth.",
+    "text": "At ONYX Motors I was the sole technical owner of about ten platforms. I built the CRM as the customer data platform and resolved about 20,000 duplicate records."
   },
   "staying": {
-    "heading": "Sed do eiusmod.",
-    "text": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia."
+    "heading": "Built to stay governed.",
+    "text": "Role-based access, quarterly access reviews and 20+ SOPs, so the systems keep working after launch."
   },
   "comeBack": {
-    "heading": "Tempor.",
-    "text": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.",
-    "contactLabel": "Get in touch",
-    "contactLink": "#"
+    "heading": "Let's talk.",
+    "text": "Open to marketing technology, marketing operations and CRM roles. Los Angeles, open to remote.",
+    "contactLabel": "Connect on LinkedIn",
+    "contactLink": "https://www.linkedin.com/in/tendao/"
   },
   "stages": [
     {
@@ -71,33 +72,29 @@
     }
   ],
   "networkLabels": [
-    "Google Search",
-    "Google Ads",
-    "Meta Ads",
-    "TikTok",
-    "LinkedIn",
-    "X",
-    "YouTube",
-    "Podcast",
-    "QR code",
-    "Affiliate · ShareASale",
-    "Email",
-    "SMS · Attentive",
-    "SMS · Postscript",
-    "Push",
-    "In-app",
-    "Direct",
-    "Shopify",
-    "Recharge",
-    "Rebuy",
-    "Consentmo",
-    "Weglot",
-    "Marketo",
+    "Shopify Plus",
+    "Hydrogen",
+    "Admin API",
+    "Webhooks",
+    "Zoho CRM",
     "Salesforce",
-    "Braze",
+    "Klaviyo",
+    "Email",
+    "SMS",
     "GA4",
-    "Meta pixel",
-    "TikTok pixel"
+    "Google Tag Manager",
+    "Meta Conversions API",
+    "Meta Ads",
+    "Google Ads",
+    "Merchant Center",
+    "BigQuery",
+    "Looker Studio",
+    "Mailchimp",
+    "OAuth / OIDC",
+    "CI/CD",
+    "Git",
+    "dbt",
+    "Cloudflare"
   ],
   "interface": {
     "soundOff": "Sound off · tap to turn on",

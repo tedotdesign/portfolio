@@ -9,6 +9,8 @@ rm -rf _site && mkdir -p _site/site
 sed 's|href="../fonts/fonts.css"|href="fonts/fonts.css"|' prototype/index.html > _site/index.html
 grep -q 'href="fonts/fonts.css"' _site/index.html
 cp -r fonts _site/fonts
+# Icons, web manifest and the link-preview image sit at the site root.
+cp brand/* _site/
 cp site/case-studies.html _site/site/
 cp -r site/projects site/assets _site/site/
 find _site -name .DS_Store -delete
