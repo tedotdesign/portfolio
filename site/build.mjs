@@ -127,6 +127,16 @@ const head = (title, base, desc) => `<!doctype html>
 
 const placeholderBadge = p => p.placeholder ? '<span class="badge">Placeholder</span>' : '';
 
+// Words on the case-study pages (optional "caseStudies" block in content/site.json; these are the defaults)
+const CS_DEFAULTS = {
+  pageTitle: 'Case studies', description: 'Selected case studies: systems built, and the decisions they changed.',
+  eyebrow: '03 — Case studies', heading: "Systems I've built, and what they changed",
+  lede: 'Each one starts with a messy problem and ends with a number and a decision. Pick a focus to reorder them.',
+  back: '← All case studies', counter: 'Case study', next: 'Next case study',
+  labels: { problem: 'Problem', approach: 'Approach', system: 'System', outcome: 'Outcome', decision: 'What changed', ethics: 'Ethics & guardrails' }
+};
+const cs = { ...CS_DEFAULTS, ...(site.caseStudies || {}), labels: { ...CS_DEFAULTS.labels, ...(site.caseStudies?.labels || {}) } };
+
 // ---------- Case studies section ----------
 function caseStudies() {
   const total = projects.length;
@@ -155,14 +165,14 @@ function caseStudies() {
           <text x="${p.map.x + 3}" y="${p.map.y - 3}">${pad(i + 1)}</text>
         </a>`).join('');
 
-  return `${head('Case studies', '', 'Selected case studies: systems built, and the decisions they changed.')}
+  return `${head(cs.pageTitle, '', cs.description)}
 <body>
 <a class="skip" href="#cases">Skip to case studies</a>
 <main id="cases" class="section cases">
   <header class="section__head">
-    <p class="hud" data-arrive>03 — Case studies</p>
-    <h1 class="display" data-headline>Systems I've built, and what they changed</h1>
-    <p class="lede" data-arrive style="--i:1">Each one starts with a messy problem and ends with a number and a decision. Pick a focus to reorder them.</p>
+    <p class="hud" data-arrive>${esc(cs.eyebrow)}</p>
+    <h1 class="display" data-headline>${esc(cs.heading)}</h1>
+    <p class="lede" data-arrive style="--i:1">${esc(cs.lede)}</p>
   </header>
 
   <div class="cases__bar" data-arrive style="--i:2">
@@ -211,12 +221,12 @@ function projectPage(p, i) {
     <p data-arrive style="--i:2">${esc(text)}</p>
   </section>` : '';
 
-  return `${head(`${p.title} — Case study`, '../', p.oneLiner)}
+  return `${head(`${p.title} — ${cs.counter}`, '../', p.oneLiner)}
 <body data-project="${esc(p.slug)}">
 <a class="skip" href="#content">Skip to content</a>
 <nav class="topnav">
-  <a class="back" href="../case-studies.html">${roll('← All case studies')}</a>
-  <span class="hud">Case study ${pad(i + 1)} / ${pad(total)}</span>
+  <a class="back" href="../case-studies.html">${roll(cs.back)}</a>
+  <span class="hud">${esc(cs.counter)} ${pad(i + 1)} / ${pad(total)}</span>
 </nav>
 <main id="content">
 ${p.placeholder ? `<p class="banner" role="note">Placeholder project. Replace this entry in <code>content/projects.json</code>, set <code>"placeholder": false</code>, then run <code>node build.mjs</code>.</p>` : ''}
@@ -238,21 +248,21 @@ ${p.placeholder ? `<p class="banner" role="note">Placeholder project. Replace th
       <span class="hud">${esc(m.note)}</span>
     </div>`).join('\n    ')}
   </section>
-${block('Problem', p.problem, 1)}${block('Approach', p.approach, 2)}
+${block(cs.labels.problem, p.problem, 1)}${block(cs.labels.approach, p.approach, 2)}
   <section class="assemble" aria-labelledby="h-system" style="--steps:${nodes.length}">
     <div class="assemble__stage" data-assemble>
-      <p class="hud">03 — System</p>
+      <p class="hud">03 — ${esc(cs.labels.system)}</p>
       <h2 id="h-system" class="h2">${esc(p.system.caption)}</h2>
       <ol class="flow">${sysNodes}
       </ol>
       <p class="hud assemble__hint" aria-hidden="true">Scroll to build the system</p>
     </div>
   </section>
-${block('Outcome', p.outcome, 4)}${block('What changed', p.decision, 5)}${block('Ethics & guardrails', p.ethics, 6)}
+${block(cs.labels.outcome, p.outcome, 4)}${block(cs.labels.decision, p.decision, 5)}${block(cs.labels.ethics, p.ethics, 6)}
   ${p.links?.length ? `<section class="section links" aria-label="Links">${p.links.map(l => `<a class="pill" href="${esc(l.href)}">${roll(l.label)}</a>`).join('')}</section>` : ''}
 
   <a class="section next" href="${esc(next.slug)}.html" data-arrive data-track="project_next">
-    <span class="hud">Next case study</span>
+    <span class="hud">${esc(cs.next)}</span>
     <span class="display next__title">${esc(next.title)}</span>
   </a>
 </main>

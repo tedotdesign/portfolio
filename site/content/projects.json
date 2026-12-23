@@ -1,40 +1,40 @@
 {
   "lenses": [
     {
-      "id": "architecture",
-      "label": "Architecture"
+      "id": "shopify",
+      "label": "Shopify & access"
     },
     {
-      "id": "web-growth",
-      "label": "Web & growth"
+      "id": "data",
+      "label": "Customer data"
     },
     {
-      "id": "evaluation",
-      "label": "Evaluation"
+      "id": "marketing",
+      "label": "Marketing systems"
     },
     {
-      "id": "analytics",
-      "label": "Analytics"
+      "id": "ai",
+      "label": "Applied AI"
     }
   ],
   "projects": [
     {
-      "slug": "one-source-of-truth",
+      "slug": "takeover-audit",
       "placeholder": false,
-      "title": "One source of truth for a DTC brand",
-      "oneLiner": "Turned spreadsheets and tools that didn't share data into one governed customer record.",
+      "title": "Store and stack takeover audit",
+      "oneLiner": "Find out who and what can touch your store, then lock it down in about two weeks.",
       "lenses": [
-        "architecture",
-        "analytics"
+        "shopify",
+        "marketing"
       ],
-      "role": "Sole technical owner · ONYX Motors",
-      "timeline": "2025–2026 · 1 yr 8 mos",
+      "role": "Engagement · fixed scope",
+      "timeline": "About 2 weeks",
       "stack": [
         "Shopify Plus",
-        "Zoho CRM",
-        "Admin API",
-        "Webhooks",
-        "Klaviyo"
+        "Google Tag Manager",
+        "GA4",
+        "Klaviyo",
+        "Admin API"
       ],
       "map": {
         "x": 18,
@@ -42,161 +42,207 @@
       },
       "metrics": [
         {
-          "label": "Duplicates resolved",
-          "value": "~20,000",
-          "note": "Customer records, in production"
-        },
-        {
           "label": "Platforms owned",
           "value": "~10",
-          "note": "Sole technical owner"
+          "note": "In-house at ONYX Motors"
         },
         {
-          "label": "SOPs and docs",
-          "value": "20+",
-          "note": "Onboarding and operations"
+          "label": "Access redesigns",
+          "value": "2",
+          "note": "In-house, in one year"
         }
       ],
-      "problem": "Customer data sat in spreadsheets and in tools that didn't share it. Every system kept its own copy of the customer, and duplicate records piled up.",
-      "approach": "I built the CRM from the ground up as the customer data platform, with custom modules for every touchpoint. Then I architected the Shopify Plus – CRM integration: native connectors plus Admin API middleware that sanitizes each record on the way in.",
+      "problem": "Logins are shared. Old agencies and apps still have access. You pay for apps nobody uses, and Shopify, GA and Meta don't agree.",
+      "approach": "I list every user, role, vendor account, app and API token, and check tracking against your orders. Then I fix the quick wins: one login per person, access profiles for agencies, unused apps removed.",
       "system": {
-        "caption": "How a customer record moves from the store to every tool that uses it.",
+        "caption": "What the two weeks look like.",
         "nodes": [
           {
-            "label": "Shopify Plus",
-            "detail": "Orders and customers"
+            "label": "Inventory",
+            "detail": "Users, apps, tokens, tracking"
           },
           {
-            "label": "Middleware",
-            "detail": "Sanitizes each record"
+            "label": "Findings",
+            "detail": "Ranked by risk and cost"
           },
           {
-            "label": "CRM",
-            "detail": "One intent-based customer profile"
+            "label": "Quick fixes",
+            "detail": "Logins, access profiles, apps"
           },
           {
-            "label": "Klaviyo and ads",
-            "detail": "Clean audiences to Meta and Google"
-          },
-          {
-            "label": "Team",
-            "detail": "One set of records to work from"
+            "label": "Handover",
+            "detail": "An access review your team runs"
           }
         ]
       },
-      "outcome": "About 20,000 duplicate customer records resolved in production, with records tied to intent-based customer profiles.",
-      "decision": "Customer records moved off spreadsheets, and the CRM became the record the other tools sync from.",
-      "ethics": "Role-based access redesigned twice in one year, with quarterly access reviews across the stack.",
+      "outcome": "You know who can change what, you stop paying for dead apps, and you get a quarterly access review your team can run.",
+      "decision": "I took over a loosely run Shopify Plus store, gave everyone their own login, set up agency access profiles, removed unused apps and redesigned role-based access twice in a year.",
+      "ethics": "I work under my own time-limited collaborator access and hand it back when we finish.",
       "links": []
     },
     {
-      "slug": "paid-media-in-house",
+      "slug": "one-customer-record",
       "placeholder": false,
-      "title": "Paid media, taken in-house",
-      "oneLiner": "Connected tracking and clean audiences, then ran Google and Meta advertising in-house.",
+      "title": "One customer record",
+      "oneLiner": "Make one system the customer record every tool syncs from, and clean out the duplicates.",
       "lenses": [
-        "web-growth",
-        "analytics"
+        "data"
       ],
-      "role": "Sole technical owner · ONYX Motors",
-      "timeline": "2025–2026",
+      "role": "Engagement · project",
+      "timeline": "About 6–10 weeks",
       "stack": [
+        "Shopify Plus",
+        "Zoho CRM",
+        "Salesforce",
+        "Klaviyo",
+        "Admin API",
+        "Webhooks"
+      ],
+      "map": {
+        "x": 40,
+        "y": 18
+      },
+      "metrics": [
+        {
+          "label": "Duplicates resolved",
+          "value": "~20,000",
+          "note": "In-house, in production"
+        }
+      ],
+      "problem": "The same customer shows up three times. Klaviyo emails them twice, and every tool counts customers differently.",
+      "approach": "We agree which system owns the customer record and the rules for matching people. I build the sync from Shopify to your CRM, clean records on the way in, merge duplicates, then send clean audiences to Klaviyo, Meta and Google.",
+      "system": {
+        "caption": "How a customer record moves through your stack.",
+        "nodes": [
+          {
+            "label": "Shopify",
+            "detail": "Orders and customers"
+          },
+          {
+            "label": "Cleaning",
+            "detail": "Each record checked"
+          },
+          {
+            "label": "CRM",
+            "detail": "One record per customer"
+          },
+          {
+            "label": "Klaviyo and ads",
+            "detail": "Clean audiences"
+          },
+          {
+            "label": "Your team",
+            "detail": "One set of records"
+          }
+        ]
+      },
+      "outcome": "One customer, one record. Counts match across tools, and your emails and ad audiences use the same clean list.",
+      "decision": "At ONYX Motors I built the CRM as the customer data platform, designed the Shopify Plus integration with Admin API middleware, and resolved about 20,000 duplicate records.",
+      "ethics": "Matching rules are written down, so your team can see why two records were merged.",
+      "links": []
+    },
+    {
+      "slug": "fractional-martech-owner",
+      "placeholder": false,
+      "title": "Fractional martech owner",
+      "oneLiner": "An accountable owner for your store, tools and vendors, without a full-time hire.",
+      "lenses": [
+        "marketing",
+        "shopify"
+      ],
+      "role": "Engagement · monthly",
+      "timeline": "Month to month",
+      "stack": [
+        "Shopify Plus",
         "GA4",
         "Google Tag Manager",
         "Meta Conversions API",
-        "Merchant Center",
-        "Klaviyo"
+        "Klaviyo",
+        "Git"
       ],
       "map": {
-        "x": 46,
-        "y": 18
+        "x": 62,
+        "y": 44
       },
       "metrics": [
         {
           "label": "Return on ad spend",
           "value": "~8x",
-          "note": "Google and Meta, in-house"
+          "note": "In-house, Google and Meta"
         },
         {
           "label": "Agencies managed",
           "value": "3",
-          "note": "Held to targets; one replaced"
+          "note": "In-house; one replaced"
         }
       ],
-      "problem": "Paid media ran through outside agencies, and the tools that measured it didn't share clean customer data.",
-      "approach": "I set up GA4, Google Tag Manager, Meta Conversions API and Merchant Center, synced clean audiences from the CRM to Meta and Google, and ran Klaviyo flows (abandoned cart, test-ride follow-up, location segments), popups and SMS.",
+      "problem": "Agencies and app vendors each own a piece of your setup. Nobody checks their work, and nobody owns the whole stack.",
+      "approach": "Each month I review vendor and agency work before it goes live, keep tracking accurate, manage renewals and access, and report what changed. Your team makes the calls; I own the platforms.",
       "system": {
-        "caption": "From a store visit to the audience and the ad it informs.",
+        "caption": "A month with a fractional owner.",
         "nodes": [
           {
-            "label": "Store",
-            "detail": "Site interactions"
+            "label": "Requests",
+            "detail": "From your team"
           },
           {
-            "label": "Tracking",
-            "detail": "GA4, Tag Manager, Conversions API"
+            "label": "Vendor work",
+            "detail": "Agencies and developers"
           },
           {
-            "label": "CRM",
-            "detail": "Clean audiences"
+            "label": "Review",
+            "detail": "Checked before release"
           },
           {
-            "label": "Meta and Google",
-            "detail": "Campaigns, run in-house"
+            "label": "Release",
+            "detail": "Published by me"
           },
           {
-            "label": "Lifecycle",
-            "detail": "Klaviyo flows and SMS"
+            "label": "Report",
+            "detail": "What changed and why"
           }
         ]
       },
-      "outcome": "Paid media reached about 8x return on ad spend.",
-      "decision": "Three agencies were held to performance targets, and one was replaced.",
-      "ethics": "",
+      "outcome": "Changes ship checked, vendors are held to targets, and one person knows how everything connects.",
+      "decision": "I held three agencies to performance targets, replaced one, and brought Google and Meta ads in-house at about 8x return on ad spend.",
+      "ethics": "No shared logins: each vendor works under its own access, reviewed every quarter.",
       "links": []
     },
     {
-      "slug": "momsherbs-agents",
+      "slug": "ai-over-governed-data",
       "placeholder": false,
-      "title": "MomsHerbs: governed data and AI agents",
-      "oneLiner": "A marketing data stack for an invented brand, with three AI agents that work only from governed metrics.",
+      "title": "AI over governed data",
+      "oneLiner": "One AI assistant that answers from your checked numbers and asks before it acts.",
       "lenses": [
-        "evaluation",
-        "analytics",
-        "architecture"
+        "ai",
+        "data"
       ],
-      "role": "Designer and builder · personal project",
-      "timeline": "2026",
+      "role": "Engagement · pilot",
+      "timeline": "About 4–6 weeks",
       "stack": [
         "dbt",
         "MetricFlow",
         "Cloudflare Workers",
-        "D1",
         "Workers AI"
       ],
       "map": {
-        "x": 72,
-        "y": 42
+        "x": 80,
+        "y": 70
       },
       "metrics": [
         {
           "label": "Governed metrics",
           "value": "8",
-          "note": "Defined once, in the data model"
+          "note": "MomsHerbs demo"
         },
         {
           "label": "AI agents",
           "value": "3",
-          "note": "Watcher, analyst, operator"
-        },
-        {
-          "label": "Eval questions",
-          "value": "20",
-          "note": "Answerable and out of scope"
+          "note": "Each with approval rules"
         }
       ],
-      "problem": "Marketing questions need answers from checked data, and AI tools need clear rules for what they may do alone.",
-      "approach": "I modelled one year of data with dbt and MetricFlow, then put three agents on top: a watcher that flags channels where return on ad spend falls or acquisition cost rises, an analyst that answers only from the governed metrics, and an operator that turns findings into proposed actions.",
+      "problem": "Your team waits on data pulls and spreadsheets. AI could answer faster, but you can't trust it with messy data or let it act alone.",
+      "approach": "We define your key metrics once. I build one assistant on top that answers only from those metrics, with written rules for what it may do alone and what a person approves.",
       "system": {
         "caption": "From raw records to an action a person approves.",
         "nodes": [
@@ -206,15 +252,15 @@
           },
           {
             "label": "Data model",
-            "detail": "Tested dbt models"
+            "detail": "Tested models"
           },
           {
             "label": "Metrics",
-            "detail": "Eight governed definitions"
+            "detail": "Defined once"
           },
           {
-            "label": "Agents",
-            "detail": "Watch, answer, propose"
+            "label": "Assistant",
+            "detail": "Answers and proposes"
           },
           {
             "label": "Approval",
@@ -222,9 +268,9 @@
           }
         ]
       },
-      "outcome": "The watcher runs daily, the analyst declines anything outside the governed metrics, and exports and budget moves wait for a person's approval.",
-      "decision": "Every action an agent proposes is checked on the server against one rule list.",
-      "ethics": "Customer-level exports include only consented customers, with emails masked. Sending email or SMS is never allowed, and every step goes to an audit log.",
+      "outcome": "Questions answered without a manual data request, every action logged, and nothing sent or spent without a person's OK.",
+      "decision": "MomsHerbs, my working demo: eight governed metrics and three agents (watcher, analyst, operator) whose actions are checked on the server against one rule list.",
+      "ethics": "Customer-level exports include only consented customers. Email and SMS are never sent automatically, and every step is logged.",
       "links": [
         {
           "label": "Live data site",
@@ -235,55 +281,6 @@
           "href": "https://momsherbs-agents.tnt-dev-env.workers.dev/console/"
         }
       ]
-    },
-    {
-      "slug": "wildfire-relief-site",
-      "placeholder": false,
-      "title": "Wildfire relief information site",
-      "oneLiner": "Built and maintained features for a public site serving people affected by the January 2025 Los Angeles fires.",
-      "lenses": [
-        "web-growth"
-      ],
-      "role": "Volunteer developer",
-      "timeline": "2025 · 2 mos",
-      "stack": [
-        "Git",
-        "Webhooks"
-      ],
-      "map": {
-        "x": 30,
-        "y": 70
-      },
-      "metrics": [
-        {
-          "label": "Views",
-          "value": "280,000+",
-          "note": "Public information site"
-        }
-      ],
-      "problem": "People affected by the January 2025 Los Angeles fires needed one place for public information.",
-      "approach": "I built and maintained features for the site as a volunteer developer.",
-      "system": {
-        "caption": "From public information to the people who needed it.",
-        "nodes": [
-          {
-            "label": "Public information",
-            "detail": "Relief resources"
-          },
-          {
-            "label": "Website",
-            "detail": "Features built and maintained"
-          },
-          {
-            "label": "Readers",
-            "detail": "People affected by the fires"
-          }
-        ]
-      },
-      "outcome": "The site reached 280,000+ views.",
-      "decision": "",
-      "ethics": "",
-      "links": []
     }
   ]
 }
