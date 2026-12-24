@@ -1,37 +1,37 @@
 {
   "page": {
-    "title": "te.design - Martech and Shopify consulting by Ten Dao",
-    "description": "I make loosely run Shopify stores and marketing tool stacks governed, so your numbers can be trusted."
+    "title": "te.design - Customer lifecycle and martech consulting by Ten Dao",
+    "description": "I connect your touchpoints, data and tools into one customer lifecycle, so you can see what works and bring customers back."
   },
   "brand": {
     "first": "te",
     "second": "design"
   },
   "opening": {
-    "headline": "Governed martech | for Shopify brands",
-    "intro": "I make loosely run Shopify stores and tool stacks governed, so your numbers can be trusted.",
-    "secondLine": "Scroll to see how."
+    "headline": "Your customer lifecycle | built to measure",
+    "intro": "I set up how your brand finds customers, records what they do, connects it across your tools, reads it, and brings them back.",
+    "secondLine": "Scroll: this page runs the same five steps on you."
   },
   "firstSteps": {
-    "words": "Nobody knows who has access to the store. Shopify, GA and Meta show different numbers. You pay for apps nobody uses, and your agency owns setup you can't see. Sound familiar? That's where I start."
+    "words": "Most brands can't say which touchpoint brought a customer in. Shopify, GA and Meta show different numbers, and half the signals never reach the CRM. I set up capture once, properly: Tag Manager, GA4, Shopify's customer events and Meta's Conversions API."
   },
   "habit": {
-    "heading": "An owner, not an agency.",
-    "text": "I've been the in-house owner who answered for the results: sole technical owner of about 10 platforms at ONYX Motors. I work the same way for you."
+    "heading": "One customer, one record.",
+    "text": "Your CRM becomes the record every tool syncs from: duplicates merged, Shopify connected, audiences sent to your ad platforms and email. I've done it in-house as the sole technical owner of about 10 platforms."
   },
   "staying": {
-    "heading": "Built to run without me.",
-    "text": "Every engagement ends with written SOPs, access you control and a review routine your team can keep. I wrote 20+ SOPs in my last role."
+    "heading": "Numbers you can act on.",
+    "text": "Your data lands in one warehouse and comes back as reports your team reads every week, with segments built from the same record. One version of revenue, not three."
   },
   "comeBack": {
-    "heading": "Book a call.",
-    "text": "A free 30-minute call to see whether I can help.",
+    "heading": "Bring them back.",
+    "text": "Flows, popups and SMS triggered by what customers actually do, with written SOPs and access you control so it keeps running without me. A free 30-minute call to see whether I can help.",
     "contactLabel": "Message me to book a call",
     "contactLink": "https://www.linkedin.com/in/tendao/"
   },
   "stages": [
     {
-      "name": "HELLO",
+      "name": "AWARENESS",
       "background": "#3f409e",
       "text": "#ffffff",
       "accent": "#ffffff",
@@ -39,7 +39,7 @@
       "shaderB": "#1d1b3a"
     },
     {
-      "name": "SOUND FAMILIAR?",
+      "name": "CAPTURE",
       "background": "#4a52b5",
       "text": "#ffffff",
       "accent": "#f5cbd4",
@@ -47,7 +47,7 @@
       "shaderB": "#3962a4"
     },
     {
-      "name": "OWNER, NOT AGENCY",
+      "name": "INTEGRATION",
       "background": "#f8e2e5",
       "text": "#23214f",
       "accent": "#5849b4",
@@ -55,7 +55,7 @@
       "shaderB": "#9e4d97"
     },
     {
-      "name": "YOURS TO KEEP",
+      "name": "INSIGHT",
       "background": "#123a33",
       "text": "#f7f3ea",
       "accent": "#e5d7a2",
@@ -63,7 +63,7 @@
       "shaderB": "#000000"
     },
     {
-      "name": "BOOK A CALL",
+      "name": "RETENTION",
       "background": "#935bbe",
       "text": "#ffffff",
       "accent": "#1d1b3a",
@@ -102,10 +102,26 @@
     "scrollHint": "SCROLL",
     "selectedWork": "ENGAGEMENTS",
     "openCaseStudy": "See the engagement",
-    "journeyButton": "YOUR JOURNEY ↑",
-    "journeyTitle": "Your journey so far",
+    "journeyButton": "YOUR LIFECYCLE ↑",
+    "journeyTitle": "Your lifecycle on this page",
     "journeyNote": "Built in this browser from what you do here. Never sent anywhere.",
-    "journeyClear": "Clear and start over"
+    "journeyClear": "Clear and start over",
+    "liveCapture": "EVENTS CAPTURED",
+    "liveIntegration": "PROFILE",
+    "liveInsight": "SEGMENT",
+    "liveRetention": "NEXT FOR YOU",
+    "firstTouch": "First touch",
+    "visits": "Visits",
+    "segNew": "New visitor",
+    "segExplorer": "Explorer",
+    "segReturning": "Returning evaluator",
+    "segReady": "Ready to talk",
+    "score": "Engagement",
+    "nbaNew": "Scroll on to the proof: open a case study and this panel will learn from it.",
+    "nbaUnread": "You haven't opened {title} yet.",
+    "nbaReturning": "Welcome back. Pick up where you left off: {title}.",
+    "nbaContacted": "Thanks for reaching out. I'll reply on LinkedIn.",
+    "nbaAllRead": "You've opened every case study. The next step is a conversation."
   },
   "caseStudies": {
     "pageTitle": "Engagements",

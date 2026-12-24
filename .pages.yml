@@ -98,6 +98,22 @@ content:
           - { name: journeyTitle, label: Journey panel title, type: string }
           - { name: journeyNote, label: Journey panel note, type: text }
           - { name: journeyClear, label: Journey panel clear button, type: string }
+          - { name: firstTouch, label: "Lifecycle panel: first touch label", type: string }
+          - { name: visits, label: "Lifecycle panel: visits label", type: string }
+          - { name: score, label: "Lifecycle panel: engagement label", type: string }
+          - { name: liveCapture, label: "Live line, stage 02", type: string }
+          - { name: liveIntegration, label: "Live line, stage 03", type: string }
+          - { name: liveInsight, label: "Live line, stage 04", type: string }
+          - { name: liveRetention, label: "Live line, stage 05", type: string }
+          - { name: segNew, label: "Segment: first visit, nothing opened", type: string }
+          - { name: segExplorer, label: "Segment: saw 2+ case studies or opened one", type: string }
+          - { name: segReturning, label: "Segment: came back in a new session", type: string }
+          - { name: segReady, label: "Segment: clicked the contact link", type: string }
+          - { name: nbaNew, label: "Next action: no case study seen yet", type: text }
+          - { name: nbaUnread, label: "Next action: one not opened yet", type: text, description: "{title} becomes a link to that case study." }
+          - { name: nbaReturning, label: "Next action: returning visitor", type: text, description: "{title} becomes a link to that case study." }
+          - { name: nbaAllRead, label: "Next action: every case study opened", type: text }
+          - { name: nbaContacted, label: "Next action: after the contact click", type: text }
 
   - name: style
     label: Sizes and colours

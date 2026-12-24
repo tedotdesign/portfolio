@@ -4,8 +4,8 @@
     {
       "page": "/index.html",
       "rule": "color-contrast",
-      "max": 35,
-      "reason": "02 paragraph: words are dimmed until they light up as you scroll; lit words pass. One element per word, so the limit is the paragraph's word count (35 since 22 Dec 2026)."
+      "max": 41,
+      "reason": "02 paragraph: words are dimmed until they light up as you scroll; lit words pass. One element per word, so the limit is the paragraph's word count (41 since 23 Dec 2026)."
     },
     {
       "page": "/index.html",

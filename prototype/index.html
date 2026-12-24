@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>te.design - Martech and Shopify consulting by Ten Dao</title>
-<meta name="description" content="I make loosely run Shopify stores and marketing tool stacks governed, so your numbers can be trusted.">
+<title>te.design - Customer lifecycle and martech consulting by Ten Dao</title>
+<meta name="description" content="I connect your touchpoints, data and tools into one customer lifecycle, so you can see what works and bring customers back.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -50,11 +50,19 @@ main{position:relative;z-index:1}
 .menu button.seen:not(.on) .n::after{content:'·';margin-left:2px}
 .progress{right:clamp(16px,3vw,40px);bottom:clamp(14px,2.4vw,28px);font:var(--fw-ui) var(--ls-progress) var(--font-ui);letter-spacing:.08em;opacity:.75}
 .profileBtn{all:unset;pointer-events:auto;cursor:pointer;font:var(--fw-ui) var(--ls-journeyButton) var(--font-ui);letter-spacing:.08em;opacity:.75;position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(14px,2.4vw,28px)}
-.profile{left:clamp(16px,3vw,40px);bottom:56px;width:min(340px,80vw);max-height:50vh;overflow:auto;background:rgb(var(--jp-bg) / .82);backdrop-filter:blur(10px);color:var(--jp-text);border-radius:12px;padding:14px 16px;font-size:var(--ls-journeyPanel);display:none}
+.profile{left:clamp(16px,3vw,40px);bottom:56px;width:min(340px,80vw);max-height:60vh;overflow:auto;background:rgb(var(--jp-bg) / .82);backdrop-filter:blur(10px);color:var(--jp-text);border-radius:12px;padding:14px 16px;font-size:var(--ls-journeyPanel);display:none}
 .profile.open{display:block}
 .profile h3{margin:0 0 6px;font:var(--fw-strong) calc(var(--ls-journeyPanel) * 13 / 12) var(--font-ui)}
 .profile ol{list-style:none;margin:8px 0;padding:0;display:grid;gap:5px;font-family:ui-monospace,Menlo,monospace;font-size:calc(var(--ls-journeyPanel) * 11.5 / 12)}
 .profile small{opacity:.6;display:block}
+.profile .blk{border-top:1px solid color-mix(in srgb,var(--jp-text) 18%,transparent);padding:8px 0}
+.profile h4{margin:0 0 4px;font:var(--fw-strong) calc(var(--ls-journeyPanel) * 10.5 / 12) var(--font-ui);letter-spacing:.08em;opacity:.7}
+.profile .blk.on h4{opacity:1}
+.profile .blk p{margin:0}
+.profile dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-family:ui-monospace,Menlo,monospace;font-size:calc(var(--ls-journeyPanel) * 11 / 12)}
+.profile dd{margin:0;overflow-wrap:anywhere}
+.profile a,.live a{color:inherit}
+.live{font:400 var(--ls-readouts)/1.6 ui-monospace,Menlo,monospace;letter-spacing:.04em;opacity:.85;border-top:1px solid color-mix(in srgb,var(--text) 30%,transparent);padding-top:10px;margin:22px 0 0;max-width:46ch}
 .profile button{font:var(--fw-ui) calc(var(--ls-journeyPanel) * 11 / 12) var(--font-ui);background:none;border:1px solid color-mix(in srgb,var(--jp-text) 30%,transparent);color:var(--jp-text);border-radius:6px;padding:4px 8px;cursor:pointer}
 /* stage 01 */
 .readouts{position:absolute;right:clamp(90px,12vw,180px);bottom:clamp(20px,4vw,56px);font:400 var(--ls-readouts)/1.7 ui-monospace,Menlo,monospace;letter-spacing:.04em;text-align:right;opacity:.75}
@@ -103,18 +111,18 @@ main{position:relative;z-index:1}
   <div class="mark"><!--c:brand.first-->te<!--/c--><i><!--c:brand.second-->design<!--/c--></i></div>
   <button class="sound" id="sound" aria-pressed="false"><!--c:interface.soundOff-->Sound off · tap to turn on<!--/c--></button>
   <nav class="menu" id="menu" aria-label="Stages">
-    <button data-go="s01"><span class="n">01</span><span class="t"><!--c:stages.0.name-->HELLO<!--/c--></span></button>
-    <button data-go="s02a"><span class="n">02</span><span class="t"><!--c:stages.1.name-->SOUND FAMILIAR?<!--/c--></span></button>
-    <button data-go="s03"><span class="n">03</span><span class="t"><!--c:stages.2.name-->OWNER, NOT AGENCY<!--/c--></span></button>
-    <button data-go="s04"><span class="n">04</span><span class="t"><!--c:stages.3.name-->YOURS TO KEEP<!--/c--></span></button>
-    <button data-go="s05"><span class="n">05</span><span class="t"><!--c:stages.4.name-->BOOK A CALL<!--/c--></span></button>
+    <button data-go="s01"><span class="n">01</span><span class="t"><!--c:stages.0.name-->AWARENESS<!--/c--></span></button>
+    <button data-go="s02a"><span class="n">02</span><span class="t"><!--c:stages.1.name-->CAPTURE<!--/c--></span></button>
+    <button data-go="s03"><span class="n">03</span><span class="t"><!--c:stages.2.name-->INTEGRATION<!--/c--></span></button>
+    <button data-go="s04"><span class="n">04</span><span class="t"><!--c:stages.3.name-->INSIGHT<!--/c--></span></button>
+    <button data-go="s05"><span class="n">05</span><span class="t"><!--c:stages.4.name-->RETENTION<!--/c--></span></button>
   </nav>
   <div class="progress" id="progress" aria-live="polite">STAGE 1 OF 5 · 1/5 VISITED</div>
-  <button class="profileBtn" id="profileBtn" aria-expanded="false"><!--c:interface.journeyButton-->YOUR JOURNEY ↑<!--/c--></button>
+  <button class="profileBtn" id="profileBtn" aria-expanded="false"><!--c:interface.journeyButton-->YOUR LIFECYCLE ↑<!--/c--></button>
   <div class="profile" id="profile" role="region" aria-label="Your journey">
-    <h3><!--c:interface.journeyTitle-->Your journey so far<!--/c--></h3>
+    <h3><!--c:interface.journeyTitle-->Your lifecycle on this page<!--/c--></h3>
     <small><!--c:interface.journeyNote-->Built in this browser from what you do here. Never sent anywhere.<!--/c--></small>
-    <ol id="events"></ol>
+    <div id="life"></div>
     <button id="clear"><!--c:interface.journeyClear-->Clear and start over<!--/c--></button>
   </div>
 </div>
@@ -124,9 +132,9 @@ main{position:relative;z-index:1}
   <section class="pin s01" id="s01" data-stage="0" data-scene="0" style="height:491.9vh">
     <div class="sticky pad">
       <div class="copy pad">
-        <div id="l1"><h1 class="h-xl"><span class="rise" style="display:inline-block"><!--c:opening.headline-->Governed martech<br>for Shopify brands<!--/c--></span></h1>
-        <p class="lede rise d1"><!--c:opening.intro-->I make loosely run Shopify stores and tool stacks governed, so your numbers can be trusted.<!--/c--></p></div>
-        <p class="lede line2" style="font:var(--fw-display) var(--fs-secondLine)/var(--lh-secondLine) var(--font-display);max-width:24ch"><!--c:opening.secondLine-->Scroll to see how.<!--/c--></p>
+        <div id="l1"><h1 class="h-xl"><span class="rise" style="display:inline-block"><!--c:opening.headline-->Your customer lifecycle<br>built to measure<!--/c--></span></h1>
+        <p class="lede rise d1"><!--c:opening.intro-->I set up how your brand finds customers, records what they do, connects it across your tools, reads it, and brings them back.<!--/c--></p></div>
+        <p class="lede line2" style="font:var(--fw-display) var(--fs-secondLine)/var(--lh-secondLine) var(--font-display);max-width:24ch"><!--c:opening.secondLine-->Scroll: this page runs the same five steps on you.<!--/c--></p>
       </div>
       <div class="readouts" id="readouts"></div>
       <div class="hint"><!--c:interface.scrollHint-->SCROLL<!--/c--></div>
@@ -137,8 +145,8 @@ main{position:relative;z-index:1}
   <section class="pin s02a" id="s02a" data-stage="1" data-scene="1" style="height:110vh">
     <div class="sticky pad">
       <div>
-        <div class="eyebrow">02 · <!--c:stages.1.name-->SOUND FAMILIAR?<!--/c--></div>
-        <p class="words" id="words"><!--c:firstSteps.words-->Nobody knows who has access to the store. Shopify, GA and Meta show different numbers. You pay for apps nobody uses, and your agency owns setup you can&#39;t see. Sound familiar? That&#39;s where I start.<!--/c--></p>
+        <div class="eyebrow">02 · <!--c:stages.1.name-->CAPTURE<!--/c--></div>
+        <p class="words" id="words"><!--c:firstSteps.words-->Most brands can&#39;t say which touchpoint brought a customer in. Shopify, GA and Meta show different numbers, and half the signals never reach the CRM. I set up capture once, properly: Tag Manager, GA4, Shopify&#39;s customer events and Meta&#39;s Conversions API.<!--/c--></p><p class="live" id="live1"></p>
       </div>
     </div>
   </section>
@@ -151,13 +159,13 @@ main{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="stub" id="s03" data-stage="2" data-scene="2"><div class="pad"><div class="eyebrow">03 · <!--c:stages.2.name-->OWNER, NOT AGENCY<!--/c--></div><h2 class="h-l rise"><!--c:habit.heading-->An owner, not an agency.<!--/c--></h2><p class="lede rise d1"><!--c:habit.text-->I&#39;ve been the in-house owner who answered for the results: sole technical owner of about 10 platforms at ONYX Motors. I work the same way for you.<!--/c--></p></div></section>
-  <section class="stub" id="s04" data-stage="3" data-scene="3"><div class="pad"><div class="eyebrow">04 · <!--c:stages.3.name-->YOURS TO KEEP<!--/c--></div><h2 class="h-l rise"><!--c:staying.heading-->Built to run without me.<!--/c--></h2><p class="lede rise d1"><!--c:staying.text-->Every engagement ends with written SOPs, access you control and a review routine your team can keep. I wrote 20+ SOPs in my last role.<!--/c--></p></div></section>
-  <section class="stub s05" id="s05" data-stage="4" data-scene="4"><div class="pad"><div class="eyebrow">05 · <!--c:stages.4.name-->BOOK A CALL<!--/c--></div><h2 class="h-xl rise"><!--c:comeBack.heading-->Book a call.<!--/c--></h2><p class="lede rise d1"><!--c:comeBack.text-->A free 30-minute call to see whether I can help.<!--/c--></p><p style="margin-top:22px"><!--c:comeBack.contact--><a class="hand" id="contact" href="https://www.linkedin.com/in/tendao/" role="button">Message me to book a call</a><!--/c--></p></div></section>
+  <section class="stub" id="s03" data-stage="2" data-scene="2"><div class="pad"><div class="eyebrow">03 · <!--c:stages.2.name-->INTEGRATION<!--/c--></div><h2 class="h-l rise"><!--c:habit.heading-->One customer, one record.<!--/c--></h2><p class="lede rise d1"><!--c:habit.text-->Your CRM becomes the record every tool syncs from: duplicates merged, Shopify connected, audiences sent to your ad platforms and email. I&#39;ve done it in-house as the sole technical owner of about 10 platforms.<!--/c--></p><p class="live" id="live2"></p></div></section>
+  <section class="stub" id="s04" data-stage="3" data-scene="3"><div class="pad"><div class="eyebrow">04 · <!--c:stages.3.name-->INSIGHT<!--/c--></div><h2 class="h-l rise"><!--c:staying.heading-->Numbers you can act on.<!--/c--></h2><p class="lede rise d1"><!--c:staying.text-->Your data lands in one warehouse and comes back as reports your team reads every week, with segments built from the same record. One version of revenue, not three.<!--/c--></p><p class="live" id="live3"></p></div></section>
+  <section class="stub s05" id="s05" data-stage="4" data-scene="4"><div class="pad"><div class="eyebrow">05 · <!--c:stages.4.name-->RETENTION<!--/c--></div><h2 class="h-xl rise"><!--c:comeBack.heading-->Bring them back.<!--/c--></h2><p class="lede rise d1"><!--c:comeBack.text-->Flows, popups and SMS triggered by what customers actually do, with written SOPs and access you control so it keeps running without me. A free 30-minute call to see whether I can help.<!--/c--></p><p style="margin-top:22px"><!--c:comeBack.contact--><a class="hand" id="contact" href="https://www.linkedin.com/in/tendao/" role="button">Message me to book a call</a><!--/c--></p><p class="live" id="live4"></p></div></section>
 </main>
 
 <script id="site-content">/* Generated from site/content/*.json by `npm run build`. Edit the content there (or in Pages CMS), not here. */
-window.SITE={"stages":[{"name":"HELLO","background":"#3f409e","text":"#ffffff","accent":"#ffffff","shaderA":"#2f2f80","shaderB":"#1d1b3a"},{"name":"SOUND FAMILIAR?","background":"#4a52b5","text":"#ffffff","accent":"#f5cbd4","shaderA":"#a5445c","shaderB":"#3962a4"},{"name":"OWNER, NOT AGENCY","background":"#f8e2e5","text":"#23214f","accent":"#5849b4","shaderA":"#f5cbd4","shaderB":"#9e4d97"},{"name":"YOURS TO KEEP","background":"#123a33","text":"#f7f3ea","accent":"#e5d7a2","shaderA":"#245048","shaderB":"#000000"},{"name":"BOOK A CALL","background":"#935bbe","text":"#ffffff","accent":"#1d1b3a","shaderA":"#eb828d","shaderB":"#3f409e"}],"networkLabels":["Shopify Plus","Hydrogen","Admin API","Webhooks","Zoho CRM","Salesforce","Klaviyo","Email","SMS","GA4","Google Tag Manager","Meta Conversions API","Meta Ads","Google Ads","Merchant Center","BigQuery","Looker Studio","Mailchimp","OAuth / OIDC","CI/CD","Git","dbt","Cloudflare"],"interface":{"soundOff":"Sound off · tap to turn on","soundOn":"Sound on · tap to turn off","scrollHint":"SCROLL","selectedWork":"ENGAGEMENTS","openCaseStudy":"See the engagement","journeyButton":"YOUR JOURNEY ↑","journeyTitle":"Your journey so far","journeyNote":"Built in this browser from what you do here. Never sent anywhere.","journeyClear":"Clear and start over"},"motion":{"openingHeadline":{"fadeOutStart":0.28,"fadeOutLength":0.112},"secondLine":{"fadeInStart":0.364,"fadeInLength":0.112,"fadeOutStart":2.7,"fadeOutLength":0.112},"textAppear":{"duration":1.1,"lineGap":0.12,"visibleShare":40},"paragraph":{"scrollLength":1.1,"allLitAt":80,"wordFade":0.25},"reel":{"screensPerProject":1.2,"cardFade":0.7},"fadeBlur":14,"switches":{"textAppear":true,"wordByWord":true,"cameraOrbit":true,"zoomPulse":true,"speedStreaks":true,"smoothJumps":true,"caseStudyMotion":true},"ambientSpeed":1,"easing":"easeOutCubic"},"type":{"interface":"Archivo, system-ui,sans-serif"},"style":{"network":{"nodeColour":"#e3e5f8","linkColour":"#ffffff","yourNodeColour":"#ffffff","speedStreaks":"#ffffff","zoomWarmColour":"#f4bdb8","largestNode":5.6,"thinnestLink":1.2,"thickestLink":2.8,"linkBrightness":0.85},"labelSizes":{"logo":18,"logoSecondPart":20,"soundButton":12,"stageMenu":11,"progress":11,"journeyButton":11,"readouts":11,"scrollHint":11,"eyebrows":12,"reelCounter":12,"chips":11,"metricLabels":11,"networkLabels":11,"journeyPanel":12},"textColours":{}},"projects":[{"t":"Store and stack takeover audit","o":"Find out who and what can touch your store, then lock it down in about two weeks.","slug":"takeover-audit","l":["SHOPIFY & ACCESS","MARKETING SYSTEMS"],"m":[["~10","PLATFORMS OWNED"],["2","ACCESS REDESIGNS"]]},{"t":"One customer record","o":"Make one system the customer record every tool syncs from, and clean out the duplicates.","slug":"one-customer-record","l":["CUSTOMER DATA"],"m":[["~20,000","DUPLICATES RESOLVED"]]},{"t":"Fractional martech owner","o":"An accountable owner for your store, tools and vendors, without a full-time hire.","slug":"fractional-martech-owner","l":["MARKETING SYSTEMS","SHOPIFY & ACCESS"],"m":[["~8x","RETURN ON AD SPEND"],["3","AGENCIES MANAGED"]]},{"t":"AI over governed data","o":"One AI assistant that answers from your checked numbers and asks before it acts.","slug":"ai-over-governed-data","l":["APPLIED AI","CUSTOMER DATA"],"m":[["8","GOVERNED METRICS"],["3","AI AGENTS"]]}]};
+window.SITE={"stages":[{"name":"AWARENESS","background":"#3f409e","text":"#ffffff","accent":"#ffffff","shaderA":"#2f2f80","shaderB":"#1d1b3a"},{"name":"CAPTURE","background":"#4a52b5","text":"#ffffff","accent":"#f5cbd4","shaderA":"#a5445c","shaderB":"#3962a4"},{"name":"INTEGRATION","background":"#f8e2e5","text":"#23214f","accent":"#5849b4","shaderA":"#f5cbd4","shaderB":"#9e4d97"},{"name":"INSIGHT","background":"#123a33","text":"#f7f3ea","accent":"#e5d7a2","shaderA":"#245048","shaderB":"#000000"},{"name":"RETENTION","background":"#935bbe","text":"#ffffff","accent":"#1d1b3a","shaderA":"#eb828d","shaderB":"#3f409e"}],"networkLabels":["Shopify Plus","Hydrogen","Admin API","Webhooks","Zoho CRM","Salesforce","Klaviyo","Email","SMS","GA4","Google Tag Manager","Meta Conversions API","Meta Ads","Google Ads","Merchant Center","BigQuery","Looker Studio","Mailchimp","OAuth / OIDC","CI/CD","Git","dbt","Cloudflare"],"interface":{"soundOff":"Sound off · tap to turn on","soundOn":"Sound on · tap to turn off","scrollHint":"SCROLL","selectedWork":"ENGAGEMENTS","openCaseStudy":"See the engagement","journeyButton":"YOUR LIFECYCLE ↑","journeyTitle":"Your lifecycle on this page","journeyNote":"Built in this browser from what you do here. Never sent anywhere.","journeyClear":"Clear and start over","liveCapture":"EVENTS CAPTURED","liveIntegration":"PROFILE","liveInsight":"SEGMENT","liveRetention":"NEXT FOR YOU","firstTouch":"First touch","visits":"Visits","segNew":"New visitor","segExplorer":"Explorer","segReturning":"Returning evaluator","segReady":"Ready to talk","score":"Engagement","nbaNew":"Scroll on to the proof: open a case study and this panel will learn from it.","nbaUnread":"You haven't opened {title} yet.","nbaReturning":"Welcome back. Pick up where you left off: {title}.","nbaContacted":"Thanks for reaching out. I'll reply on LinkedIn.","nbaAllRead":"You've opened every case study. The next step is a conversation."},"motion":{"openingHeadline":{"fadeOutStart":0.28,"fadeOutLength":0.112},"secondLine":{"fadeInStart":0.364,"fadeInLength":0.112,"fadeOutStart":2.7,"fadeOutLength":0.112},"textAppear":{"duration":1.1,"lineGap":0.12,"visibleShare":40},"paragraph":{"scrollLength":1.1,"allLitAt":80,"wordFade":0.25},"reel":{"screensPerProject":1.2,"cardFade":0.7},"fadeBlur":14,"switches":{"textAppear":true,"wordByWord":true,"cameraOrbit":true,"zoomPulse":true,"speedStreaks":true,"smoothJumps":true,"caseStudyMotion":true},"ambientSpeed":1,"easing":"easeOutCubic"},"type":{"interface":"Archivo, system-ui,sans-serif"},"style":{"network":{"nodeColour":"#e3e5f8","linkColour":"#ffffff","yourNodeColour":"#ffffff","speedStreaks":"#ffffff","zoomWarmColour":"#f4bdb8","largestNode":5.6,"thinnestLink":1.2,"thickestLink":2.8,"linkBrightness":0.85},"labelSizes":{"logo":18,"logoSecondPart":20,"soundButton":12,"stageMenu":11,"progress":11,"journeyButton":11,"readouts":11,"scrollHint":11,"eyebrows":12,"reelCounter":12,"chips":11,"metricLabels":11,"networkLabels":11,"journeyPanel":12},"textColours":{}},"projects":[{"t":"Store and stack takeover audit","o":"Find out who and what can touch your store, then lock it down in about two weeks.","slug":"takeover-audit","l":["SHOPIFY & ACCESS","MARKETING SYSTEMS"],"m":[["~10","PLATFORMS OWNED"],["2","ACCESS REDESIGNS"]]},{"t":"One customer record","o":"Make one system the customer record every tool syncs from, and clean out the duplicates.","slug":"one-customer-record","l":["CUSTOMER DATA"],"m":[["~20,000","DUPLICATES RESOLVED"]]},{"t":"Fractional martech owner","o":"An accountable owner for your store, tools and vendors, without a full-time hire.","slug":"fractional-martech-owner","l":["MARKETING SYSTEMS","SHOPIFY & ACCESS"],"m":[["~8x","RETURN ON AD SPEND"],["3","AGENCIES MANAGED"]]},{"t":"AI over governed data","o":"One AI assistant that answers from your checked numbers and asks before it acts.","slug":"ai-over-governed-data","l":["APPLIED AI","CUSTOMER DATA"],"m":[["8","GOVERNED METRICS"],["3","AI AGENTS"]]}]};
 </script>
 <script type="module">
 /* ---------- settings ---------- */
@@ -186,20 +194,55 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 /* ---------- live profile (never sent) ---------- */
 const PKEY='signal-profile-v1';
 let prof=store.get(PKEY,{visits:[],events:[]});
-const evList=document.getElementById('events');
+const L=C.interface,lifeEl=document.getElementById('life');let lifeStage=0;
+const caseNums=name=>new Set(prof.events.filter(e=>e.name===name).map(e=>+((e.detail.match(/project (\d+)/)||[])[1])).filter(Boolean));
 function track(name,detail=''){
   const e={name,detail,ts:Date.now()};prof.events.push(e);prof.events=prof.events.slice(-60);store.set(PKEY,prof);renderEvents();
 }
-function renderEvents(){
-  evList.innerHTML=prof.events.slice().reverse().slice(0,30).map(e=>{const d=new Date(e.ts);return `<li>${d.toTimeString().slice(0,8)} &nbsp;${e.name}${e.detail?' · '+e.detail:''}</li>`}).join('');
+/* The five lifecycle steps, run on this visitor: touchpoint, captured events, one profile record, a segment, a next action. */
+function lifecycle(){
+  const ev=prof.events,viewed=caseNums('case_view'),opened=caseNums('case_open');
+  const stages=new Set(ev.filter(e=>e.name==='stage_view').map(e=>e.detail.slice(0,2)));
+  const contacted=ev.some(e=>e.name==='contact_click'),visits=prof.visits.length,returning=visits>1;
+  const score=Math.min(100,visits*10+stages.size*8+viewed.size*6+opened.size*10+(contacted?30:0));
+  const seg=contacted?L.segReady:returning?L.segReturning:(viewed.size>=2||opened.size)?L.segExplorer:L.segNew;
+  const unread=PROJECTS.map((p,i)=>({p,n:i+1})).filter(x=>!opened.has(x.n)).sort((a,b)=>(viewed.has(b.n)?1:0)-(viewed.has(a.n)?1:0))[0];
+  let nba=L.nbaNew,link=null;
+  if(contacted)nba=L.nbaContacted;else if(viewed.size||opened.size){if(!unread)nba=L.nbaAllRead;else{nba=returning?L.nbaReturning:L.nbaUnread;link=unread.p}}
+  const f=prof.first||{src,ts:Date.now()};
+  const profile={id:prof.id,first_touch:f.src,first_seen:new Date(f.ts).toLocaleDateString('en-CA'),sessions:visits,stages_reached:stages.size+'/5',
+    case_studies_seen:viewed.size,case_studies_opened:opened.size,device:innerWidth<700?'phone':'desktop',contacted};
+  const parts=String(nba).split('{title}');
+  const nbaHTML=link?esc(parts[0])+`<a href="site/projects/${encodeURIComponent(link.slug)}.html" data-nba>${esc(link.t)}</a>`+esc(parts.slice(1).join('')):esc(nba);
+  return {ev,visits,score,seg,nbaHTML,profile,f};
 }
-const now=Date.now(),last=prof.visits[prof.visits.length-1];
-prof.visits.push(now);prof.visits=prof.visits.slice(-20);store.set(PKEY,prof);
-const src=new URLSearchParams(location.search).get('utm_source')||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):'direct');
-track('session_start','via '+src);
-if(last){track(now-last>7*864e5?'return_after_7d':'return_visit')}
-document.getElementById('profileBtn').onclick=e=>{const p=document.getElementById('profile');const o=p.classList.toggle('open');e.target.setAttribute('aria-expanded',o);e.target.textContent=o?'YOUR JOURNEY ↓':'YOUR JOURNEY ↑'};
-document.getElementById('clear').onclick=()=>{prof={visits:[Date.now()],events:[]};store.set(PKEY,prof);track('session_start','via '+src)};
+function renderEvents(){
+  const x=lifecycle(),pf=x.profile;
+  const blk=(i,h)=>`<div class="blk${i===lifeStage?' on':''}"><h4>${pad2(i+1)} · ${esc(NAMES[i])}</h4>${h}</div>`;
+  const dl=o=>`<dl>${Object.entries(o).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+  lifeEl.innerHTML=blk(0,dl({[L.firstTouch]:x.f.src,[L.visits]:x.visits}))
+   +blk(1,`<ol>${x.ev.slice().reverse().slice(0,12).map(e=>`<li>${new Date(e.ts).toTimeString().slice(0,8)} &nbsp;${esc(e.name)}${e.detail?' · '+esc(e.detail):''}</li>`).join('')}</ol>`)
+   +blk(2,dl(pf))
+   +blk(3,`<p>${esc(x.seg)} · ${esc(L.score)} ${x.score}/100</p>`)
+   +blk(4,`<p>${x.nbaHTML}</p>`);
+  const last=x.ev[x.ev.length-1];
+  const live=(id,h)=>{const el=document.getElementById(id);if(el&&el.innerHTML!==h)el.innerHTML=h};
+  live('live1',esc(`${L.liveCapture} · ${x.ev.length}${last?' · LAST: '+last.name.toUpperCase():''}`));
+  live('live2',esc(`${L.liveIntegration} · ${String(pf.id).toUpperCase()} · ${Object.keys(pf).length} FIELDS`));
+  live('live3',esc(`${L.liveInsight} · ${String(x.seg).toUpperCase()} · ${String(L.score).toUpperCase()} ${x.score}/100`));
+  live('live4',`${esc(L.liveRetention)} · ${x.nbaHTML}`);
+}
+document.addEventListener('click',e=>{if(e.target.closest('[data-nba]'))track('next_action_click',e.target.textContent)});
+const now=Date.now(),last=prof.visits[prof.visits.length-1],newSession=!last||now-last>18e5; // a new session after 30 minutes away
+if(newSession)prof.visits.push(now);else prof.visits[prof.visits.length-1]=now;
+prof.visits=prof.visits.slice(-20);
+const src=new URLSearchParams(location.search).get('utm_source')||(document.referrer&&new URL(document.referrer).host!==location.host?new URL(document.referrer).hostname.replace(/^www\./,''):'direct');
+if(!prof.id)prof.id='anon-'+Math.random().toString(36).slice(2,8);
+if(!prof.first)prof.first={src,ts:now};
+store.set(PKEY,prof);
+if(newSession){track('session_start','via '+src);if(last)track(now-last>7*864e5?'return_after_7d':'return_visit')}else track('page_view');
+document.getElementById('profileBtn').onclick=e=>{const p=document.getElementById('profile');const o=p.classList.toggle('open');e.target.setAttribute('aria-expanded',o);e.target.textContent=o?String(C.interface.journeyButton).replace('↑','↓'):C.interface.journeyButton};
+document.getElementById('clear').onclick=()=>{prof={visits:[Date.now()],events:[],id:'anon-'+Math.random().toString(36).slice(2,8),first:{src,ts:Date.now()}};store.set(PKEY,prof);track('session_start','via '+src)};
 
 /* ---------- stage 01 readouts ---------- */
 (function(){const d=new Date(),dev=innerWidth<700?'phone':'desktop';
@@ -216,9 +259,9 @@ cards.innerHTML=PROJECTS.map((p,i)=>`<article class="card pad" style="padding-to
  <div class="chips">${p.l.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
  <h2 class="h-l">${esc(p.t)}</h2><p class="lede">${esc(p.o)}</p>
  <div class="metrics">${p.m.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join('')}</div>
- <a class="hand" href="#" data-case="${i}">${esc(C.interface.openCaseStudy)}</a></article>`).join('');
+ <a class="hand" href="site/projects/${encodeURIComponent(p.slug)}.html" data-case="${i}">${esc(C.interface.openCaseStudy)}</a></article>`).join('');
 const cardEls=[...cards.children];let reelIdx=-1;const opened=new Set();
-cards.addEventListener('click',e=>{const a=e.target.closest('[data-case]');if(a){e.preventDefault();track('case_open','project '+(+a.dataset.case+1)+' (clicked)')}});
+cards.addEventListener('click',e=>{const a=e.target.closest('[data-case]');if(a){track('case_open','project '+(+a.dataset.case+1)+' (clicked)')}});
 document.getElementById('contact').onclick=e=>{if(e.currentTarget.getAttribute('href')==='#')e.preventDefault();track('contact_click')};
 
 /* ---------- headline reveals ---------- */
@@ -528,7 +571,7 @@ function frame(ms){
     SCENES[S.scene](pal,pIn,t,1-m,extra);
     if(m>0){const nIn=N.id==='s02a'?(NET?.2:0):(N.el.classList.contains('stub')?clamp((y-N.top+vh)/(N.h+vh*.2)):0);SCENES[N.scene](pal,nIn,t,m,null)}
   }
-  if(st!==curStage){curStage=st;if(!visited.has(st)){visited.add(st);track('stage_view','0'+(st+1)+' '+NAMES[st].toLowerCase())}
+  if(st!==curStage){curStage=st;lifeStage=st;renderEvents();if(!visited.has(st)){visited.add(st);track('stage_view','0'+(st+1)+' '+NAMES[st].toLowerCase())}
     menuBtns.forEach((b,k)=>{b.classList.toggle('on',k===st);b.classList.toggle('seen',visited.has(k));b.setAttribute('aria-current',k===st?'step':'false')});
     document.getElementById('progress').textContent=`STAGE ${st+1} OF 5 · ${visited.size}/5 VISITED`;
     if(AC&&soundOn)oscs.forEach((o,k)=>o.frequency.setTargetAtTime(BASE[st]*[1,1.5,2.004][k],AC.currentTime,.6))}
