@@ -132,7 +132,7 @@
       <figcaption class="hud">Hover a project to locate it · Arrow keys move through the list</figcaption>
     </figure>
   </div>
-  <section class="career" aria-labelledby="career-h" data-career>
+  <div class="career" role="region" aria-labelledby="career-h" data-career>
     <h3 class="career__h" id="career-h">Who you&#39;d work with</h3>
     <p class="career__intro">In-house roles since 2016 above the line; te.design&#39;s own work and volunteering below.</p>
     <div class="career__scroll">
@@ -244,7 +244,7 @@
         <p class="career__did">Owned Shopify development, led a vendor’s headless rebuild, designed the CRM and inventory integration, and ran paid ads in-house.</p>
       </div>
     </div>
-  </section>
+  </div>
 </main>
 <script>function careerInit(root,onPick){if(!root)return;const btns=[...root.querySelectorAll('.career__btn')].sort((a,b)=>parseFloat(a.parentNode.style.getPropertyValue('--x'))-parseFloat(b.parentNode.style.getPropertyValue('--x')));
 const pick=(b,fire)=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));root.querySelectorAll('[data-detail]').forEach(d=>d.hidden=d.dataset.detail!==b.dataset.role);if(fire&&onPick)onPick(b.dataset.role,b.querySelector('.career__name').textContent)};

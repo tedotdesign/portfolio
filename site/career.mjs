@@ -1,4 +1,5 @@
 // Career timeline: content/career.json -> HTML. Used by build.mjs.
+// The wrapper is a div, not a <section>: the main page treats every <section> in <main> as a lifecycle stage.
 // Paid work sits above the line, own studio and volunteer work below. Stops are placed by their decimal year;
 // labels that would collide move to the next row out from the line.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -54,7 +55,7 @@ export function renderCareer(c, { tags = false, idPrefix = 'career' } = {}) {
         <p class="career__when">${esc(e.years)}${e.industry ? ` · ${esc(e.industry)}` : ''}</p>
         ${e.did ? `<p class="career__did">${esc(e.did)}</p>` : ''}
       </div>`).join('');
-  return `<section class="career" aria-labelledby="${idPrefix}-h" data-career>
+  return `<div class="career" role="region" aria-labelledby="${idPrefix}-h" data-career>
     <h3 class="career__h" id="${idPrefix}-h">${esc(c.heading)}</h3>
     ${c.intro ? `<p class="career__intro">${esc(c.intro)}</p>` : ''}
     <div class="career__scroll">
@@ -70,7 +71,7 @@ export function renderCareer(c, { tags = false, idPrefix = 'career' } = {}) {
     </div>
     <div class="career__detail" id="${idPrefix}-detail" aria-live="polite">${details}
     </div>
-  </section>`;
+  </div>`;
 }
 
 // Selecting a stop: click, or arrow keys across every stop in time order; calls onPick(id, label).
