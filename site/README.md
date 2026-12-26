@@ -1,7 +1,7 @@
 # Case studies (placeholder)
 
 ## Editing content without code (Pages CMS)
-Everything editable lives in `content/`: `site.json` (words, stages, stage colours, network labels), `projects.json`, `style.json` (sizes and colours), `motion.json` (fade timings, animation switches, easing, drift speed) and `type.json` (fonts, weights, line heights). Edit them at https://app.pagescms.org (sign in with GitHub, open `tedotdesign/portfolio`); the forms are set up in `../.pages.yml`. Save, and the live site rebuilds in about a minute.
+Everything editable lives in `content/`: `site.json` (words, stages, stage colours, network labels), `projects.json`, `style.json` (sizes and colours), `motion.json` (fade timings, animation switches, easing, drift speed), `type.json` (fonts, weights, line heights) and `career.json` (the career timeline). Edit them at https://app.pagescms.org (sign in with GitHub, open `tedotdesign/portfolio`); the forms are set up in `../.pages.yml`. Save, and the live site rebuilds in about a minute.
 
 Every save goes through the same checks before it can go live (`.github/workflows/deploy.yml`):
 - `site/build.mjs` checks every value: hex colours, number ranges, contrast (stage text 4.5:1 and accents 3:1 on their background; text colours against all five stages), installed fonts and weights. A problem stops the build with one plain line, such as `stage 3 (HABIT) text colour: #cccccc on #f8e2e5 is 1.30:1; needs at least 4.5:1`.

@@ -98,6 +98,7 @@ content:
           - { name: journeyTitle, label: Journey panel title, type: string }
           - { name: journeyNote, label: Journey panel note, type: text }
           - { name: journeyClear, label: Journey panel clear button, type: string }
+          - { name: stackCentre, label: "02 stack map: centre label", type: string }
           - { name: firstTouch, label: "Lifecycle panel: first touch label", type: string }
           - { name: visits, label: "Lifecycle panel: visits label", type: string }
           - { name: score, label: "Lifecycle panel: engagement label", type: string }
@@ -429,10 +430,10 @@ content:
             options:
               multiple: true
               values:
-                - { value: architecture, label: Architecture }
-                - { value: web-growth, label: Web & growth }
-                - { value: evaluation, label: Evaluation }
-                - { value: analytics, label: Analytics }
+                - { value: shopify, label: "Shopify & access" }
+                - { value: data, label: "Customer data" }
+                - { value: marketing, label: "Marketing systems" }
+                - { value: ai, label: "Applied AI" }
           - { name: role, label: Your role, type: string }
           - { name: timeline, label: Timeline, type: string, description: "e.g. 2025 · 4 months" }
           - { name: stack, label: Tools used, type: string, list: true }
@@ -476,3 +477,29 @@ content:
             fields:
               - { name: x, label: Across (0-100), type: number, options: { min: 0, max: 100 } }
               - { name: y, label: Down (0-100), type: number, options: { min: 0, max: 100 } }
+
+  - name: career
+    label: Career timeline (the Engagements page, under the cards)
+    type: file
+    path: site/content/career.json
+    fields:
+      - { name: heading, label: Heading, type: string, required: true }
+      - { name: intro, label: Intro line, type: text, description: One line under the heading. Leave empty to hide it. }
+      - { name: workLabel, label: Label above the line, type: string, description: "Names the paid roles, e.g. Work" }
+      - { name: sideLabel, label: Label below the line, type: string, description: "Names the rest, e.g. te.design and volunteer" }
+      - { name: selected, label: Role shown first, type: string, description: "The id of the role whose details show before anyone picks one, e.g. onyx." }
+      - name: entries
+        label: Roles
+        description: Placed on the line by their year; the order here doesn't matter.
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Id, type: string, required: true, pattern: { regex: '^[a-z0-9-]+$', message: 'Lower-case letters, digits and dashes only.' }, description: A short name for the role that never shows on the page, e.g. precisely. Each one must be different. }
+          - { name: at, label: Year on the line, type: number, required: true, options: { min: 2000, max: 2040, step: 0.05 }, description: "Where it starts on the line, as a decimal year: 2018.5 is mid-2018." }
+          - { name: years, label: Years shown, type: string, required: true, description: "e.g. 2020–2021 or Nov 2021 – Jan 2022" }
+          - { name: employer, label: Organisation, type: string, required: true }
+          - { name: label, label: Short name on the line, type: string, description: Optional. Shown on the line instead of the organisation's full name. }
+          - { name: role, label: Role, type: string, required: true }
+          - { name: industry, label: Industry, type: string }
+          - { name: did, label: What I did, type: text, description: One sentence. Leave empty to show only the name, role and years. }
+          - { name: lane, label: Above or below the line, type: select, required: true, options: { values: [ { value: work, label: Above (paid work) }, { value: side, label: Below (studio and volunteer) } ] } }

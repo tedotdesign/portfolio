@@ -1,0 +1,171 @@
+{
+  "heading": "Who you'd work with",
+  "intro": "In-house roles since 2016 above the line; te.design's own work and volunteering below.",
+  "workLabel": "In-house",
+  "sideLabel": "te.design and volunteer",
+  "selected": "onyx",
+  "entries": [
+    {
+      "id": "tn",
+      "at": 2016.0,
+      "years": "2016–now",
+      "employer": "TN",
+      "role": "Solutions architect consultant",
+      "industry": "Nonprofits and mutual aid",
+      "did": "Pro-bono technical support for nonprofits and mutual aid groups, from static sites, CRMs and analytics to full-stack applications.",
+      "lane": "side"
+    },
+    {
+      "id": "gwig",
+      "at": 2016.35,
+      "years": "2016–2017",
+      "employer": "Go Where I Go",
+      "role": "Software engineer",
+      "industry": "Local reviews startup",
+      "did": "Built bookmarking, location mapping and live notifications, plus an admin tool for the records behind them.",
+      "lane": "work"
+    },
+    {
+      "id": "medikeeper-2017",
+      "at": 2017.2,
+      "years": "2017",
+      "employer": "MediKeeper",
+      "role": "Software engineer",
+      "industry": "Health and wellness",
+      "did": "Owned the employer and member dashboard redesign and moved page loading to the browser, so pages loaded almost instantly.",
+      "lane": "work"
+    },
+    {
+      "id": "penchecks",
+      "at": 2018.0,
+      "years": "2018",
+      "employer": "PenChecks Trust",
+      "role": "Software developer",
+      "industry": "Fintech, retirement",
+      "did": "Built the company’s first CI/CD pipeline and brought the engineering team onto Git.",
+      "lane": "work"
+    },
+    {
+      "id": "centralsquare",
+      "at": 2018.55,
+      "years": "2018–2019",
+      "employer": "CentralSquare",
+      "role": "Software developer",
+      "industry": "Under NDA",
+      "did": "Work covered by a non-disclosure agreement.",
+      "lane": "work"
+    },
+    {
+      "id": "studio-2019",
+      "at": 2019.1,
+      "years": "2019–2020",
+      "employer": "te.design (formerly Creatively Bland Co)",
+      "role": "Founder",
+      "industry": "Own web studio",
+      "did": "Took small-business sites from mockup to production, with deploys the owners could run themselves.",
+      "lane": "side",
+      "label": "te.design"
+    },
+    {
+      "id": "cpra",
+      "at": 2020.0,
+      "years": "2020",
+      "employer": "CPRA Working Group",
+      "role": "Technical input, volunteer",
+      "industry": "Data privacy",
+      "did": "Gave technical input to a working group on the California Privacy Rights Act.",
+      "lane": "side"
+    },
+    {
+      "id": "medikeeper-2020",
+      "at": 2020.35,
+      "years": "2020",
+      "employer": "MediKeeper",
+      "role": "Software engineer",
+      "industry": "Health and wellness",
+      "did": "Earned Scrum certification (CSM) while developing with an agile team.",
+      "lane": "work"
+    },
+    {
+      "id": "idiq",
+      "at": 2020.6,
+      "years": "2020–2021",
+      "employer": "IDIQ",
+      "role": "Software engineer",
+      "industry": "Identity protection",
+      "did": "Built the company’s first identity provider on OAuth and OpenID Connect, and shipped a partner integration through it.",
+      "lane": "work"
+    },
+    {
+      "id": "precisely",
+      "at": 2021.35,
+      "years": "2021",
+      "employer": "Precisely",
+      "role": "Web application developer",
+      "industry": "Data, Salesforce CRM",
+      "did": "One of two developers on the Salesforce CRM behind every subscription deal and order.",
+      "lane": "work"
+    },
+    {
+      "id": "iapmo",
+      "at": 2021.85,
+      "years": "Nov 2021 – Jan 2022",
+      "employer": "IAPMO",
+      "role": "Software engineer consultant",
+      "industry": "Standards and certification",
+      "did": "",
+      "lane": "work"
+    },
+    {
+      "id": "studio-2022",
+      "at": 2022.0,
+      "years": "2022–2025",
+      "employer": "te.design (formerly Creatively Bland Co)",
+      "role": "Founder, part-time",
+      "industry": "Own web studio",
+      "did": "Part-time alongside other work: took ideas from design to proof of concept to production, building each one as a working product.",
+      "lane": "side",
+      "label": "te.design"
+    },
+    {
+      "id": "snowshoe",
+      "at": 2022.45,
+      "years": "2022",
+      "employer": "SnowShoe Stamps",
+      "role": "Software engineer",
+      "industry": "Loyalty",
+      "did": "Worked in production React across the customer web app, API, merchant dashboard and integrations.",
+      "lane": "work"
+    },
+    {
+      "id": "hfla",
+      "at": 2023.9,
+      "years": "2023–2025",
+      "employer": "Hack for LA",
+      "role": "Lead developer, volunteer",
+      "industry": "Civic data",
+      "did": "Led volunteer engineers on 311-Data: tickets, reviews and releases to the public site.",
+      "lane": "side"
+    },
+    {
+      "id": "wildfire-relief",
+      "at": 2025.05,
+      "years": "2025",
+      "employer": "Wildfire relief website",
+      "role": "Volunteer developer",
+      "industry": "Wildfire relief",
+      "did": "Built and maintained features for a relief-resource map for people affected by the Los Angeles wildfires, January to February 2025.",
+      "lane": "side"
+    },
+    {
+      "id": "onyx",
+      "at": 2025.3,
+      "years": "2025–2026",
+      "employer": "ONYX Motors",
+      "role": "Solutions architect, Shopify owner",
+      "industry": "Direct-to-consumer e-commerce",
+      "did": "Owned Shopify development, led a vendor’s headless rebuild, designed the CRM and inventory integration, and ran paid ads in-house.",
+      "lane": "work"
+    }
+  ]
+}

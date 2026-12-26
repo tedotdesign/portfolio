@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { checkCareer, renderCareer, careerScript } from './career.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const data = JSON.parse(fs.readFileSync(path.join(root, 'content/projects.json'), 'utf8'));
@@ -15,6 +16,9 @@ const lensLabel = Object.fromEntries(lenses.map(l => [l.id, l.label]));
 // Check the content before writing anything, so a typo stops the build (and the deploy) with a plain message.
 const site = JSON.parse(fs.readFileSync(path.join(root, 'content/site.json'), 'utf8'));
 const need = (cond, msg) => { if (!cond) { console.error('Content problem: ' + msg); process.exit(1); } };
+// Career timeline (content/career.json); the renderer lives in career.mjs.
+const career = JSON.parse(fs.readFileSync(path.join(root, 'content/career.json'), 'utf8'));
+checkCareer(career, need);
 const HEX = /^#[0-9a-fA-F]{6}$/;
 need(site.stages?.length === 5, 'site.json needs exactly 5 stages');
 site.stages.forEach((st, i) => ['background', 'text', 'accent', 'shaderA', 'shaderB'].forEach(k =>
@@ -194,7 +198,9 @@ function caseStudies() {
       <figcaption class="hud">Hover a project to locate it · Arrow keys move through the list</figcaption>
     </figure>
   </div>
+  ${renderCareer(career)}
 </main>
+<script>${careerScript}careerInit(document.querySelector('[data-career]'));</script>
 </body>
 </html>
 `;
@@ -308,7 +314,7 @@ const forPage = {
   type: { interface: `${FONTS[type.fonts.interface].family}, ${FALLBACK.interface}` },
   style: { network: sn, labelSizes: style.labelSizes, textColours: Object.fromEntries(Object.entries(style.textColours).filter(([, v]) => v)) },
   projects: projects.map(p => ({
-    t: p.title, o: p.oneLiner, slug: p.slug,
+    t: p.title, o: p.oneLiner, slug: p.slug, s: p.stack || [],
     l: (p.lenses || []).map(id => (lensLabel[id] || id).toUpperCase()),
     m: (p.metrics || []).slice(0, 3).map(x => [x.value, String(x.label).toUpperCase()])
   }))

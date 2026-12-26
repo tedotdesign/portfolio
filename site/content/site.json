@@ -121,7 +121,8 @@
     "nbaUnread": "You haven't opened {title} yet.",
     "nbaReturning": "Welcome back. Pick up where you left off: {title}.",
     "nbaContacted": "Thanks for reaching out. I'll reply on LinkedIn.",
-    "nbaAllRead": "You've opened every case study. The next step is a conversation."
+    "nbaAllRead": "You've opened every case study. The next step is a conversation.",
+    "stackCentre": "ONE RECORD"
   },
   "caseStudies": {
     "pageTitle": "Engagements",
